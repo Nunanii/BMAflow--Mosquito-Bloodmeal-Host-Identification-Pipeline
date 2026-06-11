@@ -1,0 +1,19 @@
+# Nextflow runtime files — never commit these
+work/
+.nextflow/
+.nextflow.log*
+
+# Pipeline results — too large for git
+results/
+
+# Reference database — downloaded automatically on first run (storeDir)
+db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS noise
+.DS_Store
+Thumbs.db
